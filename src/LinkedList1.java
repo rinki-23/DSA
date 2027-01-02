@@ -28,6 +28,5 @@ public class LinkedList1 {
         // linking
         node2.next = node3;  // or node1.next.next = node3;
         System.out.println(node1.next.next.data);
-
     }
 }
